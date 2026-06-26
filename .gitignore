@@ -1,0 +1,7 @@
+target/
+.idea/
+.vscode/
+*.iml
+.mvn/apache-maven-*/
+.mvn/*.zip
+.mvn/*.tar.gz
